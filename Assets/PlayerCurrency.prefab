@@ -44,4 +44,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15f86d00ede569745a0230ba925fecba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  _startingCash: 5
+  _startingCash: 500
+  remaningSpins: 3

@@ -47,6 +47,9 @@ public class CardPackSelect : MonoBehaviour
         {
             ShopItemManager._items.Remove(_itemData);
             StartCoroutine(Move());
+            Debug.LogError(ShopItemManager.gameObject.activeSelf);
+            Debug.LogError(CarditemManager.gameObject.activeSelf);
+
         }
     }
 

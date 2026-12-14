@@ -75,6 +75,7 @@ public class GamblingManager : MonoBehaviour
             gambaSymbols[4] = gameSymbols[2];
             statStorage.IsFirstSpin = false;
             PreHandleSymbols(gambaSymbols);
+            PlayerWallet.Instance.RemaningSpins--;
             return;
 
         }
@@ -162,6 +163,14 @@ public class GamblingManager : MonoBehaviour
 
     void CaculateScore(Symbol[] symbols)
     {
+        bool hasGemUnfication = false;
+        foreach (var item in PerkManger.Instance.ActivePerks)
+        {
+            if (item is GemUnifciation)
+            {
+                hasGemUnfication = true;
+            }
+        }
         int longestStreak = 0;
         Symbol lSSymbol;
         float LStreakValue = 0;
@@ -178,10 +187,13 @@ public class GamblingManager : MonoBehaviour
             var item = symbols[i];
             if (item.SymbolIndex != lastSymbol)
             {
-                lastSymbol = item.SymbolIndex;
-                currentStreak = 0;
-                CStreakValue = 0;
-                cScoreAddtions = new();
+                if (!(hasGemUnfication && (item.SymbolIndex == 0 || item.SymbolIndex == 3 || item.SymbolIndex == 4) && (lastSymbol == 0 || lastSymbol == 3 || lastSymbol == 4)))
+                {
+                    lastSymbol = item.SymbolIndex;
+                    currentStreak = 0;
+                    CStreakValue = 0;
+                    cScoreAddtions = new();
+                } //
             }
             currentStreak++;
             CStreakValue += item.Value;

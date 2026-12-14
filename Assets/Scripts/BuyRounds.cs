@@ -28,16 +28,16 @@ public class BuyRounds : MonoBehaviour
     }
     void UpdateText()
     {
-        text.text = $"{(int)statStorage.BuyRoundsPrice}";
+        text.text = $"{Mathf.Floor(statStorage.BuyRoundsPrice)}";
     }
     void PurcahseRounds()
     {
-        if (PlayerWallet.Instance.HasEnoughCash((int)statStorage.BuyRoundsPrice))
+        if (PlayerWallet.Instance.HasEnoughCash(Mathf.Floor(statStorage.BuyRoundsPrice)))
         {
             print("Bought");
-            PlayerWallet.Instance.Cash -= (int)statStorage.BuyRoundsPrice;
+            PlayerWallet.Instance.Cash -= Mathf.Floor(statStorage.BuyRoundsPrice);
             statStorage.RoundsBought += 1;
-            statStorage.BuyRoundsPrice = MathF.Pow(1.01f, statStorage.RoundsBought) * 2 * statStorage.RoundsBought + 1;
+            statStorage.BuyRoundsPrice = MathF.Pow(1.01f, statStorage.RoundsBought) * 0.3f * statStorage.RoundsBought + 1;
             UpdateText();
             PlayerWallet.Instance.RemaningSpins++;
         }

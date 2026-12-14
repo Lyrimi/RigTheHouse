@@ -115,6 +115,7 @@ public class ComboScreen : MonoBehaviour
     public void Finished(bool Completed, GameObject perkObj)
     {
         PerkManger.Instance.IsActive = false;
+
         StartCoroutine(FinishScreen(Completed, perkObj));
     }
 
@@ -142,6 +143,7 @@ public class ComboScreen : MonoBehaviour
         time = animator.GetCurrentAnimatorStateInfo(0).length;
         yield return new WaitForSeconds(time - 0.3f);
         WatingComboScreen.transform.position = StartPostion;
+
         ResetCam();
     }
 

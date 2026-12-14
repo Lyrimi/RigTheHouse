@@ -20,7 +20,7 @@ public class StreekMult : PersistentPerk
 
         if (score > 0)
         {
-            curMult *= INCREASE;
+            curMult += INCREASE;
         }
         else
         {

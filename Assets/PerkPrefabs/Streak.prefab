@@ -106,4 +106,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StreekMult
   MaxAmount: -1
-  PerkDescription: 
+  PerkDescription: 'Streak Multiplier:
+
+    The more times you win in a row the higher the value multipler.'

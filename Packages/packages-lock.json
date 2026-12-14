@@ -269,9 +269,9 @@
       }
     },
     "com.unity.timeline": {
-      "version": "6.6.0",
+      "version": "file:com.unity.timeline",
       "depth": 0,
-      "source": "builtin",
+      "source": "embedded",
       "dependencies": {
         "com.unity.modules.director": "1.0.0",
         "com.unity.modules.animation": "1.0.0",

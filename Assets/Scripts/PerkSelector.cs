@@ -36,6 +36,10 @@ public class PerkSelector : MonoBehaviour
 
     void PerkChosen()
     {
+        if (!gameObject.activeSelf)
+        {
+            return;
+        }
         foreach (var item in ItemManager._items)
         {
             if (item != _itemData)

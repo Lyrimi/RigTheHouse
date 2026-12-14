@@ -106,6 +106,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoubleValueGems
   MaxAmount: -1
-  PerkDescription: Doubles the value gem symbols
+  PerkDescription: Increses the value gem symbols
   symbolsToAffect: 000000000300000004000000i
-  mult: 2
+  aditon: 3

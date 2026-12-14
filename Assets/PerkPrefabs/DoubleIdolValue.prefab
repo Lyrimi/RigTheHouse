@@ -106,6 +106,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoubleValueGems
   MaxAmount: -1
-  PerkDescription: Doubles the value Idol symbols
+  PerkDescription: Increses the value Idol symbols
   symbolsToAffect: 0100000005000000i
-  mult: 2
+  aditon: 5

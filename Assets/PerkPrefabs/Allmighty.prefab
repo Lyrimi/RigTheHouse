@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2436037596335733520}
   - component: {fileID: 4667197786154285585}
-  - component: {fileID: -7768947450395087377}
+  - component: {fileID: -7191705858217808189}
   m_Layer: 0
   m_Name: Allmighty
   m_TagString: Untagged
@@ -93,7 +93,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &-7768947450395087377
+--- !u!114 &-7191705858217808189
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -102,6 +102,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 5170214633460886298}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: acb85941340460947b839b3b7c28667c, type: 3}
+  m_Script: {fileID: 11500000, guid: 18c429b9de7704f4f9030f9e31649be1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoubleValueGems
+  m_EditorClassIdentifier: Assembly-CSharp::Almight
+  MaxAmount: -1
+  PerkDescription: 'Almighty:
+
+    Swaps the raity of the jackpot symbol with the raity of the most common symbol'

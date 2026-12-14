@@ -20,6 +20,8 @@ public class PerkManger : MonoBehaviour
     InputAction Y;
     InputAction LR;
 
+    InputAction Cancel;
+
     public List<PerkBase> ActivePerks = new();
 
     public List<PerkBase> perkObjects = new();
@@ -53,16 +55,21 @@ public class PerkManger : MonoBehaviour
         B = InputSystem.actions.FindAction("B");
         Y = InputSystem.actions.FindAction("Y");
         LR = InputSystem.actions.FindAction("Move");
+        Cancel = InputSystem.actions.FindAction("Select");
 
         R.performed += RA;
         G.performed += GA;
         B.performed += BA;
         Y.performed += YA;
         LR.performed += LRA;
+        Cancel.performed += CA;
 
         DontDestroyOnLoad(gameObject);
     }
-
+    void CA(InputAction.CallbackContext callbackContext)
+    {
+        Failed();
+    }
     void RA(InputAction.CallbackContext callbackContext)
     {
         AddInput(4);
@@ -200,7 +207,11 @@ public class PerkManger : MonoBehaviour
 
     void Failed()
     {
-        print("failed");
+        if (!IsActive)
+        {
+            return;
+        }
+        Debug.LogError("failed");
         RestartInput();
         OnCompletion?.Invoke(false, null);
     }

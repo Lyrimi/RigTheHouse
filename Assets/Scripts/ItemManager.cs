@@ -96,7 +96,7 @@ public class ItemManager : MonoBehaviour
 
     void SelectItem(InputAction.CallbackContext callbackContext)
     {
-        if (gameObject.activeInHierarchy == false)
+        if (gameObject.activeInHierarchy == false || !gameObject.activeSelf)
         {
             return;
         }

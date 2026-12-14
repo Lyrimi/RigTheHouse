@@ -62,6 +62,6 @@ public class PlayerWallet : MonoBehaviour
 
     public bool HasEnoughCash(float cost)
     {
-        return cost < Cash;
+        return cost <= Cash;
     }
 }

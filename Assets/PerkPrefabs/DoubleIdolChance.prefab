@@ -106,6 +106,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoubleChanceItems
   MaxAmount: -1
-  PerkDescription: Increase the chance of Idols appering
+  PerkDescription: Increses the chance of Idols appering
   symbolsToAffect: 0100000005000000i
   mult: 1.2

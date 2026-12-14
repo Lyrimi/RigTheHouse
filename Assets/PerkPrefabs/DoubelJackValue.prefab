@@ -106,6 +106,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoubleValueGems
   MaxAmount: -1
-  PerkDescription: Doubles the value of jackpot symbol
+  PerkDescription: Increses the value of jackpot symbol
   symbolsToAffect: 02000000i
-  mult: 2
+  aditon: 25
